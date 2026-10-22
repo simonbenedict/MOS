@@ -167,4 +167,4 @@ def main(task: str, web: bool, no_files: bool, no_code: bool, no_hil: bool) -> N
         console.print(f"[bold red]An unexpected error occurred:[/bold red] {e}")
 
 if __name__ == "__main__":
-    main()
+    main(prog_name="m1.py")

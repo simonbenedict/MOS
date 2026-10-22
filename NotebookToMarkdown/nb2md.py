@@ -84,4 +84,4 @@ def convert(input_path: str, output: str | None, workers: int) -> None:
     print(f"\nDone! Converted: {converted}, Errors: {errors}")
 
 if __name__ == '__main__':
-    convert()
+    convert(prog_name="nb2md.py")

@@ -5,6 +5,7 @@
 # ]
 # ///
 
+import argparse
 import os
 import sys
 import zipfile
@@ -109,12 +110,13 @@ version: 1.0.0
     return md_content
 
 def main():
-    if len(sys.argv) < 2:
-        print("Usage: uv run bundle_skill.py <url_to_llms.txt>")
-        print("Example: uv run bundle_skill.py https://docs.anthropic.com/llms.txt")
-        sys.exit(1)
-
-    target_url = sys.argv[1]
+    parser = argparse.ArgumentParser(
+        prog="llmskill.py",
+        description="Bundle documentation from llms.txt into a Claude skill.",
+        epilog="Example: llmskill.py https://docs.anthropic.com/llms.txt",
+    )
+    parser.add_argument("url", help="URL of llms.txt or the documentation site")
+    target_url = parser.parse_args().url
 
     # Basic URL cleanup
     if not target_url.startswith('http'):

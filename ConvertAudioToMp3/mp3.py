@@ -129,4 +129,4 @@ def convert(input_path: str, output: str | None, workers: int) -> None:
 
 
 if __name__ == "__main__":
-    convert()
+    convert(prog_name="mp3.py")

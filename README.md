@@ -15,7 +15,7 @@ This is why the Python-scripts include special [inline script metadata](https://
 2. Run the script:
 ```bash
 # a) running a script directly (from this repository, without downloading it first)
-uv run https://raw.githubusercontent.com/SimonB97/MOS/main/<path-to-script> <args>
+uv run https://raw.githubusercontent.com/simon-ami/MOS/main/<path-to-script> <args>
 
 # b) running a script after downloading it
 uv run <path-to-script> <args>
@@ -30,7 +30,21 @@ Replace `<path-to-script>` with the path to the script you want to run, and `<ar
 
 **Example:**
 
-Running the [Audio Converter](https://github.com/SimonB97/my-open-scripts/tree/main/ConvertAudioToMp3):
+Running the [Audio Converter](https://github.com/simon-ami/MOS/tree/main/ConvertAudioToMp3):
 ```bash
-uv run https://raw.githubusercontent.com/SimonB97/MOS/main/ConvertAudioToMp3/mp3.py input_folder -o output_folder
+uv run https://raw.githubusercontent.com/simon-ami/MOS/main/ConvertAudioToMp3/mp3.py input_folder -o output_folder
 ```
+
+### Using uvrun
+
+```bash
+uv tool install uvrun
+uvrun -a https://github.com/simon-ami/MOS
+uvrun mp3 input_folder -o output_folder
+uvrun llmskill https://docs.anthropic.com/llms.txt
+uvrun mp3 -- --help
+```
+
+Use `-- --help` to show a script's help through uvrun. `uvrun --help` shows uvrun's own help.
+Script help uses stable filenames such as `mp3.py`. Launch the script with `uvrun mp3`,
+`uv run mp3.py`, or `python mp3.py` with its dependencies installed.

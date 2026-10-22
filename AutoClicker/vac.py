@@ -366,4 +366,4 @@ def main(calibrate: str, load_config: bool, debug: bool) -> None:
             find_and_click(website_img, "website", debug=debug)
 
 if __name__ == "__main__":
-    main()
+    main(prog_name="vac.py")
