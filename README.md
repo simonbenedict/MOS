@@ -15,7 +15,7 @@ This is why the Python-scripts include special [inline script metadata](https://
 2. Run the script:
 ```bash
 # a) running a script directly (from this repository, without downloading it first)
-uv run https://raw.githubusercontent.com/simon-ami/MOS/main/<path-to-script> <args>
+uv run https://raw.githubusercontent.com/simonbenedict/MOS/main/<path-to-script> <args>
 
 # b) running a script after downloading it
 uv run <path-to-script> <args>
@@ -30,16 +30,16 @@ Replace `<path-to-script>` with the path to the script you want to run, and `<ar
 
 **Example:**
 
-Running the [Audio Converter](https://github.com/simon-ami/MOS/tree/main/ConvertAudioToMp3):
+Running the [Audio Converter](https://github.com/simonbenedict/MOS/tree/main/ConvertAudioToMp3):
 ```bash
-uv run https://raw.githubusercontent.com/simon-ami/MOS/main/ConvertAudioToMp3/mp3.py input_folder -o output_folder
+uv run https://raw.githubusercontent.com/simonbenedict/MOS/main/ConvertAudioToMp3/mp3.py input_folder -o output_folder
 ```
 
 ### Using uvrun
 
 ```bash
 uv tool install uvrun
-uvrun -a https://github.com/simon-ami/MOS
+uvrun -a https://github.com/simonbenedict/MOS
 uvrun mp3 input_folder -o output_folder
 uvrun llmskill https://docs.anthropic.com/llms.txt
 uvrun mp3 -- --help

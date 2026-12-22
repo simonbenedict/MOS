@@ -48,7 +48,7 @@ uv run mp3.py --help
 ```
 > **Recommended:** When using `uv`, you can replace `mp3.py` with the path to the script in this repository, so you don't need to save the file first, e.g.: 
 > ```bash
-> uv run https://raw.githubusercontent.com/simon-ami/MOS/main/ConvertAudioToMp3/mp3.py input_folder -o output_folder
+> uv run https://raw.githubusercontent.com/simonbenedict/MOS/main/ConvertAudioToMp3/mp3.py input_folder -o output_folder
 > ```
 > 
 > **Alternatively**, you can download the script and **run it directly with Python/pip.**
